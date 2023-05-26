@@ -1,1 +1,0 @@
-Group 7 and 12
