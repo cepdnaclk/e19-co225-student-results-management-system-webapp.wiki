@@ -1,4 +1,4 @@
-# OVERVIEW
+# PROJECT OVERVIEW
 
 Welcome to _ACADEMetrix_, a cutting-edge student result management system designed to revolutionize the way educational institutions track and manage student performance. _ACADEMetrix_ offers a comprehensive set of features and functionalities aimed at empowering main management, batch administrators, course coordinators, and students. By leveraging the power of technology, _ACADEMetrix_ provides a user-friendly interface and a range of tools to streamline result management, facilitate progress tracking, and enhance the academic experience for all stakeholders. Join us on this exciting journey as we build _ACADEMetrix_ and unlock new possibilities in student result management. Together, let's embark on an incredible adventure of academic excellence in the digital age.
 
