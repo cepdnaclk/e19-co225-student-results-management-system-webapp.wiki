@@ -65,12 +65,14 @@ The back-end of _ACADEMetrix_🌐 focuses on building scalable and efficient ser
    
 *    Java Spring Boot: Spring Boot is a popular Java framework that simplifies the development of robust and scalable web applications. It provides a  
      comprehensive set of tools, libraries, and conventions for building backend services, handling data, and managing application configuration.
+
 ![spb](https://github.com/cepdnaclk/e19-co225-student-results-management-system-webapp/assets/115541926/83b497b5-5803-46fe-8c25-7f3b7c4fe8bd)
 
 
 
 ### Database:
 _ACADEMetrix_🌐 utilizes MySQL as its relational database management system (RDBMS). MySQL is widely recognized for its reliability, performance, and ease of use. It provides a secure and efficient solution for storing and managing student and result data. With its support for structured query language (SQL), MySQL enables efficient retrieval, manipulation, and storage of data, ensuring the integrity and security🔒 of the information.
+
 ![mysql](https://github.com/cepdnaclk/e19-co225-student-results-management-system-webapp/assets/115541926/07001e75-fcc5-428c-adfb-0e610c47a515)
 
 
