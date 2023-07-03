@@ -30,23 +30,40 @@ The scope of _ACADEMetrix_🌐 encompasses a wide range of features and function
    _ACADEMetrix_🌐 automatically calculates the current GPA of students based on their grades and credit hours. This feature provides students with real-time updates on their academic performance.
 
 ### 2. Progress Tracking 🎯:
-   Students can set desired GPAs and _ACADEMetrix_🌐 provides insights on the results needed in upcoming semesters to achieve those goals. This feature helps students plan their academic journey effectively.
+   Students can set desired GPAs and _ACADEMetrix_🌐 provides insights on the results needed in upcoming semesters to achieve those goals. This feature 
+   helps students plan their academic journey effectively.
 
 ### 3. Subject Ranking Analysis 📈:
-   _ACADEMetrix_🌐 analyzes subject rankings within a specific field of study, allowing students to compare their performance with their peers. This feature provides valuable insights into individual subject strengths and areas for improvement.
+   _ACADEMetrix_🌐 analyzes subject rankings within a specific field of study, allowing students to compare their performance with their peers. This 
+   feature provides valuable insights into individual subject strengths and areas for improvement.
 
 
 ## Technology Stack ⚙️:
 _ACADEMetrix_🌐 leverages a powerful and robust technology stack to deliver a seamless user experience and efficient result management:
 
-### 1. Front End:
-   - HTML, CSS, JavaScript for creating dynamic and interactive user interfaces.
-   - Vue.js, a progressive JavaScript framework, for building responsive and intuitive web applications.
+### Front End:
+The front-end of ACADEMetrix focuses on creating dynamic and interactive user interfaces. It utilizes the following technologies:
 
-### 2. Back End:
-   - Java Spring Boot, a popular Java framework, for building scalable and efficient server-side applications.
+   -HTML (HyperText Markup Language): HTML is the standard markup language used for structuring the content of web pages.
+
+   -CSS (Cascading Style Sheets): CSS is used for designing and styling the visual layout of web pages, enhancing the user interface with colors, fonts, 
+    and responsive design.
+
+   -JavaScript: JavaScript is a versatile scripting language that enables the implementation of dynamic and interactive features on web pages.
+
+   -Vue.js: Vue.js is a progressive JavaScript framework known for its simplicity, scalability, and flexibility. It allows for the creation of responsive 
+    and intuitive web applications, providing enhanced user experience through its component-based architecture and reactivity.
+
+
+### Back End:
+The back-end of ACADEMetrix focuses on building scalable and efficient server-side applications. It utilizes the following technologies:
    
-### 3. Database:
-   - MySQL, a widely used relational database management system, for storing and managing student and result data securely.
+    -Java Spring Boot: Spring Boot is a popular Java framework that simplifies the development of robust and scalable web applications. It provides a 
+    comprehensive set of tools, libraries, and conventions for building backend services, handling data, and managing application configuration.
 
-_ACADEMetrix_🌐 aims to provide a reliable and secure platform for educational institutions to manage student results effectively. The user-friendly interface, advanced analytics, and personalized features empower main management, batch administrators, course coordinators, and students to achieve academic excellence and reach their full potential.
+
+### Database:
+ACADEMetrix utilizes MySQL as its relational database management system (RDBMS). MySQL is widely recognized for its reliability, performance, and ease of use. It provides a secure and efficient solution for storing and managing student and result data. With its support for structured query language (SQL), MySQL enables efficient retrieval, manipulation, and storage of data, ensuring the integrity and security🔒 of the information.
+
+
+Overall _ACADEMetrix_🌐 aims to provide a reliable and secure platform for educational institutions to manage student results effectively. The user-friendly interface, advanced analytics, and personalized features empower main management, batch administrators, course coordinators, and students to achieve academic excellence and reach their full potential.
