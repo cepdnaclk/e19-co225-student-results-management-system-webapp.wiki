@@ -2,6 +2,7 @@
 
 Welcome to _ACADEMetrix_🌐, a cutting-edge student result management system designed to revolutionize the way educational institutions track and manage student performance. _ACADEMetrix_🌐 offers a comprehensive set of features and functionalities aimed at empowering main management, batch administrators, course coordinators, and students. By leveraging the power of technology, _ACADEMetrix_🌐 provides a user-friendly interface and a range of tools to streamline result management, facilitate progress tracking, and enhance the academic experience for all stakeholders. Join us on this exciting journey as we build _ACADEMetrix_🌐 and unlock new possibilities in student result management. Together, let's embark on an incredible adventure of academic excellence in the digital age.
 
+
 ## Project Scope 🔭:
 The scope of _ACADEMetrix_🌐 encompasses a wide range of features and functionalities designed to cater to the needs of educational institutions. The primary beneficiaries of this project are:
 
@@ -55,16 +56,23 @@ The front-end of _ACADEMetrix_🌐 focuses on creating dynamic and interactive u
 *    Vue.js: Vue.js is a progressive JavaScript framework known for its simplicity, scalability, and flexibility. It allows for the creation of 
      responsive and intuitive web applications, providing enhanced user experience through its component-based architecture and reactivity.
 
+![vue](https://github.com/cepdnaclk/e19-co225-student-results-management-system-webapp/assets/115541926/fba45164-320d-4a4f-b892-563a09f6f80b)
 
+
+                
 ### Back End:
 The back-end of _ACADEMetrix_🌐 focuses on building scalable and efficient server-side applications. It utilizes the following technologies:
    
 *    Java Spring Boot: Spring Boot is a popular Java framework that simplifies the development of robust and scalable web applications. It provides a  
      comprehensive set of tools, libraries, and conventions for building backend services, handling data, and managing application configuration.
+![spb](https://github.com/cepdnaclk/e19-co225-student-results-management-system-webapp/assets/115541926/83b497b5-5803-46fe-8c25-7f3b7c4fe8bd)
+
 
 
 ### Database:
 _ACADEMetrix_🌐 utilizes MySQL as its relational database management system (RDBMS). MySQL is widely recognized for its reliability, performance, and ease of use. It provides a secure and efficient solution for storing and managing student and result data. With its support for structured query language (SQL), MySQL enables efficient retrieval, manipulation, and storage of data, ensuring the integrity and security🔒 of the information.
+![mysql](https://github.com/cepdnaclk/e19-co225-student-results-management-system-webapp/assets/115541926/07001e75-fcc5-428c-adfb-0e610c47a515)
+
 
 
 Overall _ACADEMetrix_🌐 aims to provide a reliable and secure platform for educational institutions to manage student results effectively. The user-friendly interface, advanced analytics, and personalized features empower main management, batch administrators, course coordinators, and students to achieve academic excellence and reach their full potential.
