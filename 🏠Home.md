@@ -1,32 +1,33 @@
-# PROJECT OVERVIEW 🚀
+# 🚀 PROJECT OVERVIEW 
 
 Welcome to _ACADEMetrix_🌐, a cutting-edge student result management system designed to revolutionize the way educational institutions track and manage student performance. _ACADEMetrix_🌐 offers a comprehensive set of features and functionalities aimed at empowering main management, batch administrators, course coordinators, and students. By leveraging the power of technology, _ACADEMetrix_🌐 provides a user-friendly interface and a range of tools to streamline result management, facilitate progress tracking, and enhance the academic experience for all stakeholders. Join us on this exciting journey as we build _ACADEMetrix_🌐 and unlock new possibilities in student result management. Together, let's embark on an incredible adventure of academic excellence in the digital age.
 
 
-## Project Scope 🔭:
+## 🔭 Project Scope :
 The scope of _ACADEMetrix_🌐 encompasses a wide range of features and functionalities designed to cater to the needs of educational institutions. The primary beneficiaries of this project are:
 
-### Main Management 🧑‍💼:
+### 1.Main Management 🧑‍💼:
 - Control profiles of batch administrators and students.
 - Monitor and oversee the overall performance and progress of students and courses.
 - Access comprehensive reports and analytics to gain valuable insights into academic trends and patterns.
 
-### Batch Administrators 🧑‍💻:
+### 2.Batch Administrators 🧑‍💻:
 - Manage courses, including creating, editing, and deleting course information.
 - Enroll students in courses and assign instructors.
 - Generate reports and analyze course performance.
 
-### Course Coordinators 🧑‍🏫:
+### 3.Course Coordinators 🧑‍🏫:
 - Upload and manage student results for respective courses.
 - Access and analyze course-specific performance metrics and trends.
 - Provide feedback and guidance to students based on their performance.
 
-### Students 🧑‍🎓:
+### 4.Students 🧑‍🎓:
 - View and analyze their own academic results, including grades and GPA.
 - Track their academic progress and set goals for desired GPAs.
 - Access comprehensive reports on subject rankings within their field of study.
 
-## Features 📦:
+
+## 📦 Features :
 ### 1. Current GPA Calculation 🏆:
    * _ACADEMetrix_🌐 automatically calculates the current GPA of students based on their grades and credit hours. This feature provides students with 
    real-time updates on their academic performance.
@@ -40,7 +41,7 @@ The scope of _ACADEMetrix_🌐 encompasses a wide range of features and function
    feature provides valuable insights into individual subject strengths and areas for improvement.
 
 
-## Technology Stack ⚙️:
+## ⚙️ Technology Stack :
 _ACADEMetrix_🌐 leverages a powerful and robust technology stack to deliver a seamless user experience and efficient result management:
 
 ### Front End:
